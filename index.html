@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TEFFIT - Yogurt Natural Premium Peruano con frutas andinas auténticas">
+    <meta name="theme-color" content="#10b981">
+    <title>TEFFIT - Yogurt Natural Premium Peruano</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/Logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- OVERLAY INICIAL -->
+    <div class="overlay-inicial" id="overlay">
+        <div class="overlay-container">
+            <img src="assets/USAR.png" alt="TEFFIT Logo" class="overlay-logo">
+        </div>
+    </div>
+
+    <!-- HEADER FIJO -->
+    <header class="header" id="header">
+        <div class="header-container">
+            <div class="logo-mini">
+                <img src="assets/USAR.png" alt="TEFFIT">
+            </div>
+            <nav class="navbar">
+                <ul class="nav-links">
+                    <li><a href="#inicio">INICIO</a></li>
+                    <li><a href="#productos">PRODUCTOS</a></li>
+                    <li><a href="#beneficios">BENEFICIOS</a></li>
+                    <li><a href="#contacto">CONTACTO</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="inicio">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="assets/video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fadeInDown">Yogurt Natural Premium</h1>
+            <p class="hero-subtitle animate-fadeInDown" style="animation-delay: 0.2s;">Elaborado con frutas andinas auténticas y fermentación natural</p>
+            <button class="cta-button animate-fadeInDown" style="animation-delay: 0.4s;" data-scroll="#productos">Descubre Más</button>
+        </div>
+    </section>
+
+    <!-- SECCIÓN PRODUCTOS -->
+    <section class="productos-section" id="productos">
+        <div class="container">
+            <h2 class="section-title">Nuestros Productos</h2>
+            <p class="section-subtitle">Elaborados con los mejores ingredientes naturales del Perú</p>
+            
+            <div class="products-grid">
+                <!-- Fresa -->
+                <div class="product-card animate-slideInUp" style="animation-delay: 0.1s;">
+                    <div class="product-image" style="background: linear-gradient(135deg, #ff6b6b 0%, #ff1744 100%);">
+                        <span class="product-emoji">🍓</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Fresa</h3>
+                        <p>Yogurt natural con fresas frescas de la sierra peruana</p>
+                        <div class="accent-line"></div>
+                    </div>
+                </div>
+
+                <!-- Mango -->
+                <div class="product-card animate-slideInUp" style="animation-delay: 0.2s;">
+                    <div class="product-image" style="background: linear-gradient(135deg, #ffa500 0%, #ff8c00 100%);">
+                        <span class="product-emoji">🥭</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mango</h3>
+                        <p>Delicioso yogurt con mango premium de Piura</p>
+                        <div class="accent-line"></div>
+                    </div>
+                </div>
+
+                <!-- Arándano -->
+                <div class="product-card animate-slideInUp" style="animation-delay: 0.3s;">
+                    <div class="product-image" style="background: linear-gradient(135deg, #9c27b0 0%, #7c4dff 100%);">
+                        <span class="product-emoji">🫐</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Arándano</h3>
+                        <p>Rico en antioxidantes, yogurt con arándanos frescos</p>
+                        <div class="accent-line"></div>
+                    </div>
+                </div>
+
+                <!-- Aguaymanto -->
+                <div class="product-card animate-slideInUp" style="animation-delay: 0.4s;">
+                    <div class="product-image" style="background: linear-gradient(135deg, #ff9800 0%, #e65100 100%);">
+                        <span class="product-emoji">🧡</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Aguaymanto</h3>
+                        <p>Fruta andina exótica con propiedades nutritivas únicas</p>
+                        <div class="accent-line"></div>
+                    </div>
+                </div>
+
+                <!-- Higo -->
+                <div class="product-card animate-slideInUp" style="animation-delay: 0.5s;">
+                    <div class="product-image" style="background: linear-gradient(135deg, #f4d03f 0%, #d4af37 100%);">
+                        <span class="product-emoji">🟫</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Higo</h3>
+                        <p>Yogurt natural con pulpa de higo de la costa peruana</p>
+                        <div class="accent-line"></div>
+                    </div>
+                </div>
+
+                <!-- Natural -->
+                <div class="product-card animate-slideInUp" style="animation-delay: 0.6s;">
+                    <div class="product-image" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%);">
+                        <span class="product-emoji">✨</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Natural Puro</h3>
+                        <p>Yogurt natural sin aditivos, solo cultivos vivos</p>
+                        <div class="accent-line"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN BENEFICIOS -->
+    <section class="beneficios-section" id="beneficios">
+        <div class="container">
+            <h2 class="section-title">Por Qué Elegir TEFFIT</h2>
+            <p class="section-subtitle">Beneficios que transformarán tu salud</p>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card benefit-card-1 animate-slideInUp">
+                    <div class="benefit-number counter" data-target="1000">0</div>
+                    <h3>100% Natural</h3>
+                    <p>Elaborado sin conservantes, colorantes artificiales ni aditivos químicos. Solo ingredientes puros del Perú</p>
+                </div>
+
+                <div class="benefit-card benefit-card-2 animate-slideInUp" style="animation-delay: 0.1s;">
+                    <div class="benefit-number counter" data-target="5000">0</div>
+                    <h3>Proteínas Vivas</h3>
+                    <p>Contiene cultivos probióticos vivos que fortalecen tu sistema digestivo e inmunológico</p>
+                </div>
+
+                <div class="benefit-card benefit-card-3 animate-slideInUp" style="animation-delay: 0.2s;">
+                    <div class="benefit-number counter" data-target="100">0</div>
+                    <h3>Frutas Andinas</h3>
+                    <p>Utilizamos frutas auténticas de la sierra peruana llenas de nutrientes y sabor</p>
+                </div>
+
+                <div class="benefit-card benefit-card-4 animate-slideInUp" style="animation-delay: 0.3s;">
+                    <div class="benefit-number counter" data-target="50">0</div>
+                    <h3>Calcio Natural</h3>
+                    <p>Aporte superior de calcio para huesos fuertes y dientes saludables</p>
+                </div>
+
+                <div class="benefit-card benefit-card-5 animate-slideInUp" style="animation-delay: 0.4s;">
+                    <div class="benefit-number counter" data-target="365">0</div>
+                    <h3>Producción Diaria</h3>
+                    <p>Elaboramos nuestro yogurt fresco cada día en nuestras instalaciones refrigeradas</p>
+                </div>
+
+                <div class="benefit-card benefit-card-6 animate-slideInUp" style="animation-delay: 0.5s;">
+                    <div class="benefit-number counter" data-target="2025">0</div>
+                    <h3>Desde 2020</h3>
+                    <p>Años de experiencia llevando salud y buen gusto a los hogares peruanos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN FAQ -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <p class="section-subtitle">Resolvemos tus dudas sobre TEFFIT</p>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-header" data-faq="0">
+                        <h3>¿Cuál es la diferencia entre el yogurt TEFFIT y otros yogures?</h3>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>TEFFIT se diferencia por su fermentación natural sin aditivos, el uso exclusivo de frutas andinas premium del Perú, y nuestros cultivos probióticos vivos que benefician tu sistema digestivo. Cada lote se produce fresco sin conservantes.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header" data-faq="1">
+                        <h3>¿Cuánto tiempo dura el yogurt en refrigeración?</h3>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Nuestro yogurt se mantiene fresco por hasta 30 días desde su elaboración en refrigeración. Como contiene cultivos vivos sin conservantes, es importante mantenerlo entre 2-4°C y consumirlo preferentemente antes de la fecha de vencimiento.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header" data-faq="2">
+                        <h3>¿Es apto para personas con intolerancia a la lactosa?</h3>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Sí, nuestro yogurt es generalmente bien tolerado por personas con intolerancia a la lactosa leve a moderada, ya que la fermentación descompone la lactosa. Sin embargo, recomendamos consultar con un especialista en caso de intolerancia severa.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header" data-faq="3">
+                        <h3>¿Dónde puedo comprar TEFFIT?</h3>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Encontrarás TEFFIT en principales supermercados, tiendas naturistas y dietéticas de Lima y regiones. También puedes contactarnos directamente a través de WhatsApp o nuestro formulario de contacto para pedidos personalizados y entregas a domicilio.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-header" data-faq="4">
+                        <h3>¿Cuáles son los valores nutricionales por porción?</h3>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-body">
+                        <p>Por cada 100g: Calorías 85-95 kcal, Proteínas 3.5g, Grasas 2.5g, Carbohidratos 12g, Calcio 120mg. Los valores exactos varían según el sabor. Visita nuestro empaques para información nutricional completa o contáctanos para detalles específicos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN FORMULARIO CONTACTO -->
+    <section class="contacto-formulario-section" id="contacto-formulario">
+        <div class="container">
+            <h2 class="section-title">Ponte en Contacto</h2>
+            <p class="section-subtitle">¿Preguntas? Estaremos felices de ayudarte</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Tu mensaje aquí..."></textarea>
+                </div>
+
+                <div class="form-message" id="formMessage"></div>
+                
+                <button type="submit" class="btn-submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Sobre TEFFIT</h4>
+                    <p>Somos productores de yogurt natural premium peruano, comprometidos con la salud y la excelencia. Utilizamos ingredientes 100% naturales de la sierra peruana.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contacto</h4>
+                    <p>Email: fallamejiaj75@gmail.com</p>
+                    <p>WhatsApp: +51 952 003 092</p>
+                    <p>Teléfono: +51 952 003 092</p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Síguenos</h4>
+                    <div class="social-links">
+                        <a href="https://facebook.com/teffitperu" target="_blank" aria-label="Facebook">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://instagram.com/teffitperu" target="_blank" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0m5.521 11.8h-5.064V7.896h-2.914v3.904H5.596v2.403h3.947v5.368h2.914v-5.368h5.521v-2.403z"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/51952003092" target="_blank" aria-label="WhatsApp">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004c-1.445 0-2.816.356-4.002 1.02l-.279-.144-2.894.762.777-2.836-.183-.29c-.7-1.125-1.074-2.43-1.074-3.802 0-4.455 3.626-8.074 8.084-8.074 2.154 0 4.176.84 5.701 2.364 1.524 1.524 2.366 3.547 2.366 5.701 0 4.453-3.626 8.074-8.084 8.074m6.619-16.884C17.922 1.112 15.314 0 12.502 0S7.082 1.112 4.922 3.271C2.762 5.43 1.65 8.038 1.65 10.85c0 1.752.436 3.47 1.293 5.016l-1.372 5.009 5.147-1.35c1.454.86 3.122 1.315 4.882 1.315 2.812 0 5.42-1.112 7.58-3.271 2.16-2.159 3.271-5.03 3.271-7.842 0-2.812-1.11-5.683-3.27-7.842"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 TEFFIT - Yogurt Natural Premium Peruano. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LIGHTBOX GALERÍA -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <img id="lightboxImage" src="" alt="">
+            <button class="lightbox-close" id="lightboxClose">&times;</button>
+        </div>
+    </div>
+
+    <!-- CDNs -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- <script src="https://cdn.jsdelivr.net/gh/jerwelsh/Lenis@0.2.24/dist/lenis.min.js"></script> -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>

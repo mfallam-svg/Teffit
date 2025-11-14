@@ -1,0 +1,171 @@
+{
+  "projectName": "TEFFIT - Yogurt Natural Premium",
+  "version": "1.0.0",
+  "description": "Página web moderna y profesional para TEFFIT, marca de yogurt natural premium peruano",
+  "author": "Desarrollo Web TEFFIT",
+  "email": "contacto@teffit.com",
+  
+  "config": {
+    "siteTitle": "TEFFIT - Yogurt Natural Premium Peruano",
+    "siteDescription": "Yogurt natural premium elaborado con frutas andinas auténticas del Perú. Sin conservantes, 100% natural.",
+    "siteUrl": "https://www.teffit.com",
+    "contactEmail": "contacto@teffit.com",
+    "phone": "+51 1 XXXX XXXX",
+    "whatsapp": "+51 9 XXXX XXXX",
+    "language": "es",
+    "currency": "PEN"
+  },
+
+  "colors": {
+    "primary": "#10b981",
+    "primaryDark": "#059669",
+    "primaryDarker": "#0d8659",
+    "bgLight": "#f0fdf4",
+    "text": "#6b7280",
+    "black": "#1f2937",
+    "white": "#ffffff",
+    "gray": "#e5e7eb",
+    "gray100": "#f9fafb"
+  },
+
+  "typography": {
+    "fontFamily": "Poppins, sans-serif",
+    "weights": [300, 400, 600, 700],
+    "sizes": {
+      "h1": "5rem",
+      "h2": "3rem",
+      "h3": "1.5rem",
+      "p": "1rem",
+      "small": "0.875rem"
+    }
+  },
+
+  "breakpoints": {
+    "mobile": "320px",
+    "tablet": "768px",
+    "desktop": "1200px"
+  },
+
+  "sections": {
+    "overlay": {
+      "duration": 3,
+      "color1": "#14ca0d",
+      "color2": "#059669",
+      "animations": ["fadeIn", "logoBounce", "logoScale", "logoPulse"]
+    },
+    "header": {
+      "delay": 3.5,
+      "links": ["INICIO", "PRODUCTOS", "BENEFICIOS", "CONTACTO"]
+    },
+    "hero": {
+      "videoFile": "assets/video.mp4",
+      "overlayOpacity": 0.85,
+      "minHeight": "100vh"
+    },
+    "productos": {
+      "count": 6,
+      "items": [
+        {
+          "name": "Fresa",
+          "emoji": "🍓",
+          "gradient": "135deg, #ff6b6b 0%, #ff1744 100%"
+        },
+        {
+          "name": "Mango",
+          "emoji": "🥭",
+          "gradient": "135deg, #ffa500 0%, #ff8c00 100%"
+        },
+        {
+          "name": "Arándano",
+          "emoji": "🫐",
+          "gradient": "135deg, #9c27b0 0%, #7c4dff 100%"
+        },
+        {
+          "name": "Aguaymanto",
+          "emoji": "🧡",
+          "gradient": "135deg, #ff9800 0%, #e65100 100%"
+        },
+        {
+          "name": "Higo",
+          "emoji": "🟫",
+          "gradient": "135deg, #f4d03f 0%, #d4af37 100%"
+        },
+        {
+          "name": "Natural Puro",
+          "emoji": "✨",
+          "gradient": "135deg, #10b981 0%, #059669 100%"
+        }
+      ]
+    },
+    "beneficios": {
+      "count": 6,
+      "items": [
+        { "number": 1000, "title": "100% Natural", "description": "Sin conservantes ni aditivos" },
+        { "number": 5000, "title": "Proteínas Vivas", "description": "Cultivos probióticos" },
+        { "number": 100, "title": "Frutas Andinas", "description": "De la sierra peruana" },
+        { "number": 50, "title": "Calcio Natural", "description": "Huesos saludables" },
+        { "number": 365, "title": "Producción Diaria", "description": "Fresco todos los días" },
+        { "number": 2025, "title": "Desde 2020", "description": "Años de experiencia" }
+      ]
+    },
+    "faq": {
+      "count": 5,
+      "items": [
+        {
+          "question": "¿Cuál es la diferencia entre el yogurt TEFFIT y otros yogures?",
+          "category": "producto"
+        },
+        {
+          "question": "¿Cuánto tiempo dura el yogurt en refrigeración?",
+          "category": "conservacion"
+        },
+        {
+          "question": "¿Es apto para personas con intolerancia a la lactosa?",
+          "category": "salud"
+        },
+        {
+          "question": "¿Dónde puedo comprar TEFFIT?",
+          "category": "compra"
+        },
+        {
+          "question": "¿Cuáles son los valores nutricionales por porción?",
+          "category": "nutricion"
+        }
+      ]
+    },
+    "contacto": {
+      "formEmail": "contacto@teffit.com",
+      "fields": ["nombre", "email", "mensaje"]
+    }
+  },
+
+  "animations": {
+    "transitionSmooth": "cubic-bezier(0.25, 0.46, 0.45, 0.94)",
+    "transitionBounce": "cubic-bezier(0.68, -0.55, 0.265, 1.55)",
+    "durations": {
+      "fast": "0.3s",
+      "normal": "0.8s",
+      "slow": "2s"
+    }
+  },
+
+  "social": {
+    "facebook": "https://facebook.com/teffitperu",
+    "instagram": "https://instagram.com/teffitperu",
+    "whatsapp": "https://wa.me/51XXXXXXXXX"
+  },
+
+  "cdn": {
+    "fonts": "https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap",
+    "gsap": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js",
+    "scrollTrigger": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js",
+    "lenis": "https://cdn.jsdelivr.net/gh/jerwelsh/Lenis@0.2.24/dist/lenis.min.js",
+    "threejs": "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+  },
+
+  "assets": {
+    "logo": "assets/USAR.png",
+    "favicon": "assets/Logo.png",
+    "video": "assets/video.mp4"
+  }
+}
