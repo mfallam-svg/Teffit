@@ -1,0 +1,9 @@
+[build]
+  # Esta línea es lo mismo que poner "hugo" en el campo de la imagen
+  command = "hugo"
+  # Esta línea es lo mismo que poner "public" en el campo de directorio de publicación
+  publish = "public"
+
+[context.production.environment]
+  # ESTA LÍNEA ES CLAVE: Indica a Netlify que instale Hugo antes de compilar.
+  HUGO_VERSION = "0.152.2"
